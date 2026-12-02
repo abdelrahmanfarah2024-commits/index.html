@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى أحمد ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Tahoma, sans-serif;
+    background: linear-gradient(135deg, #1b1025, #54243e, #171322);
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+}
+
+header {
+    padding: 25px;
+    background: rgba(0,0,0,.25);
+}
+
+header h1 {
+    color: #ffb6cb;
+    font-size: 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px;
+}
+
+nav button {
+    background: #e78ba9;
+    border: none;
+    padding: 12px 17px;
+    border-radius: 20px;
+    cursor: pointer;
+    color: #271322;
+    font-weight: bold;
+}
+
+nav button:hover {
+    background: white;
+}
+
+.page {
+    display: none;
+    padding: 35px 20px;
+    max-width: 850px;
+    margin: auto;
+    animation: appear .5s;
+}
+
+.page.active {
+    display: block;
+}
+
+h2 {
+    color: #ffb6cb;
+    margin-bottom: 25px;
+}
+
+p {
+    font-size: 19px;
+    line-height: 2;
+    margin: 15px auto;
+}
+
+.date {
+    font-size: 35px;
+    color: #ffd1df;
+    margin: 25px;
+    font-weight: bold;
+}
+
+.heart {
+    font-size: 65px;
+    margin: 20px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 3px solid #e78ba9;
+}
+
+.message {
+    background: rgba(255,255,255,.1);
+    padding: 25px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+footer {
+    padding: 25px;
+    color: #ffc6d8;
+}
+
+@keyframes appear {
+    from {opacity: 0; transform: translateY(15px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>حكايتنا يا أحمد ❤️</h1>
+    <p>في حكايات بتفضل جوا القلب مهما عدى الوقت</p>
+</header>
+
+<nav>
+    <button onclick="showPage('home')">البداية</button>
+    <button onclick="showPage('date1')">14/6</button>
+    <button onclick="showPage('date2')">أول خروجة</button>
+    <button onclick="showPage('photos')">صورنا</button>
+    <button onclick="showPage('letters')">رسائل</button>
+    <button onclick="showPage('song')">أغنيتنا</button>
+</nav>
+
+<section id="home" class="page active">
+    <div class="heart">❤️</div>
+    <h2>أهلاً بيك في حكايتنا</h2>
+    <p>
+        أحمد، عملتلك المكان ده عشان أجمع فيه
+        شوية من ذكرياتنا والحاجات اللي ليها مكانة
+        كبيرة عندي.
+    </p>
+    <p>يمكن الكلام ميكفيش، بس كل تفصيلة هنا ليها حكاية.</p>
+</section>
+
+<section id="date1" class="page">
+    <h2>يوم ميتنسيش</h2>
+    <div class="date">14 / 6 ❤️</div>
+    <p>
+        يوم من الأيام اللي هتفضل محفورة في ذاكرتي،
+        يوم ليه حكاية خاصة ومكان مختلف عندي.
+    </p>
+</section>
+
+<section id="date2" class="page">
+    <h2>أول خروجة لينا</h2>
+    <div class="date">21 / 7 🌷</div>
+    <p>
+        أول خروجة، وأول ذكريات كتير اتجمعت في يوم واحد.
+        تفاصيل صغيرة بس بالنسبالي كانت كبيرة أوي.
+    </p>
+</section>
+
+<section id="photos" class="page">
+    <h2>ذكرياتنا بالصور 📸</h2>
+    <p>كل صورة وراها حكاية وذكرى.</p>
+
+    <div class="gallery">
+        <!-- ضيفي صوركم هنا -->
+        <img src="photo1.jpg" alt="ذكرياتنا">
+        <img src="photo2.jpg" alt="ذكرياتنا">
+        <img src="photo3.jpg" alt="ذكرياتنا">
+        <img src="photo4.jpg" alt="ذكرياتنا">
+        <img src="photo5.jpg" alt="ذكرياتنا">
+    </div>
+</section>
+
+<section id="letters" class="page">
+    <h2>كلام من قلبي ليك 💌</h2>
+
+    <div class="message">
+        <p>
+            أحمد، مهما حاولت أوصفلك مكانتك عندي
+            مش هعرف أقول كل اللي جوايا.
+            وجودك في حياتي كان مليان تفاصيل وذكريات
+            عمري ما هعتبرها عادية.
+        </p>
+    </div>
+
+    <div class="message">
+        <p>
+            وحشتني تفاصيل كتير، كلامنا وضحكنا
+            وكل لحظة حلوة جمعتنا.
+            بتمنى دايمًا تكون بخير وتحقق كل اللي نفسك فيه.
+        </p>
+    </div>
+
+    <div class="message">
+        <p>
+            شكرًا على كل ذكرى حلوة،
+            وعلى كل لحظة كانت سبب في ابتسامتي.
+            هتفضل حكايتنا ليها مكانها الخاص عندي.
+        </p>
+    </div>
+</section>
+
+<section id="song" class="page">
+    <h2>أغنيتنا 🎵</h2>
+    <div class="heart">🎶</div>
+    <p>اللي بينا – عمرو دياب</p>
+    <p>أغنية مرتبطة بذكرى جميلة من حكايتنا.</p>
+    <a href="https://www.youtube.com/results?search_query=عمرو+دياب+اللي+بينا"
+       target="_blank"
+       style="color:#ffd1df;font-size:20px;">
+       اسمع الأغنية هنا ❤️
+    </a>
+</section>
+
+<footer>
+    <p>Made with love ❤️</p>
+    <p>For Ahmed</p>
+</footer>
+
+<script>
+function showPage(pageId) {
+    document.querySelectorAll(".page").forEach(page => {
+        page.classList.remove("active");
+    });
+
+    document.getElementById(pageId).classList.add("active");
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+</script>
+
+</body>
+</html>
